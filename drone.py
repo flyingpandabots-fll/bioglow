@@ -39,7 +39,7 @@ def line_square(speed=100):
 def drone_mission():
     robot.drive_base.settings(450,450,450,450)
     #driving to mission 1 and pushing drone
-    robot.drive_base.straight(620)
+    robot.drive_base.straight(622)
     robot.drive_base.straight(-50)
     # getting aligned with the landing area
     robot.drive_base.turn(-30)

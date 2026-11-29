@@ -13,7 +13,7 @@ def vine_mission():
     #Go slow and push vine down
     drive_base.settings(100, 100, 100, 100)
     drive_base.straight(-130)
-    drive_base.straight(130)
+    drive_base.straight(110)
 
     # Go back home
     drive_base.settings(900, 900, 900, 900)

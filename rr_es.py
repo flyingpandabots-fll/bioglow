@@ -6,12 +6,6 @@ from pybricks.hubs import PrimeHub
 from robot import drive_base, right_arm, left_arm, hub
 
 def rr_es_mission():
-    drive_base.use_gyro(False)
-    wait(20)
-    drive_base.reset()
-    wait(20)
-
-    drive_base.use_gyro(True)
     drive_base.settings(300,900,300,900)
     right_arm.reset_angle(0)
     #go to the mission 5
@@ -51,4 +45,4 @@ def rr_es_mission():
     drive_base.straight(-50)   
     drive_base.arc(-460,-55)
     drive_base.stop()
-    left_arm.run_angle(100, 90)
+    left_arm.run_angle(200, 90)
