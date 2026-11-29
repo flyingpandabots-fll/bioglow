@@ -4,13 +4,13 @@
 #include <SoftwareSerial.h>
 #include <LiquidCrystal.h>
 /* Danger values */
-#define DEPTH_DANGER 350
+#define DEPTH_DANGER 300
 
 // Temperature where we need to alert
-#define TEMPERATURE_DANGER 80
+#define TEMPERATURE_DANGER 65
 
 //Flow rate where we need to alert
-#define FLOW_DANGER 250
+#define FLOW_DANGER 50
 
 // Turbidity value where we need to alert
 #define TURBIDITY_DANGER 500
@@ -255,6 +255,17 @@ void writeToBluetooth()
     Serial.print(", Fish count: ");
     Serial.println(fishCount);
 
+    Serial.print("Thresholds: Flow rate: ");
+    Serial.print(FLOW_DANGER);
+    Serial.print(" liters/hour, Depth: ");
+    Serial.print(DEPTH_DANGER);
+    Serial.print(" cm, Temperature: ");
+    Serial.print(TEMPERATURE_DANGER);
+    Serial.print("F, Turbidity: ");
+    Serial.print(TURBIDITY_DANGER);
+    Serial.print(" , Wall distance: ");
+    Serial.println(WALL_DISTANCE);
+
     /* Bluetooth */
     Serial1.print("Flow rate: ");
     Serial1.print(literPerHour);
@@ -268,6 +279,18 @@ void writeToBluetooth()
     Serial1.print(fishDistance);
     Serial1.print(", Fish count: ");
     Serial1.println(fishCount);
+
+    Serial1.print("Thresholds: Flow rate: ");
+    Serial1.print(FLOW_DANGER);
+    Serial1.print(" liters/hour, Depth: ");
+    Serial1.print(DEPTH_DANGER);
+    Serial1.print(" cm, Temperature: ");
+    Serial1.print(TEMPERATURE_DANGER);
+    Serial1.print("F, Turbidity: ");
+    Serial1.print(TURBIDITY_DANGER);
+    Serial1.print(", Wall distance: ");
+    Serial1.println(WALL_DISTANCE);
+
     loopCount = 0;
   }
 
@@ -298,10 +321,11 @@ void handleDismiss() {
   dismissed = true;
 }
 void readFromBluetooth() {
-  if (Serial.available() > 0) {
+  if (Serial1.available() > 0) {
     // Read until newline character
-    String message = Serial.readStringUntil('\n');
-    
+    String message = Serial1.readStringUntil('\n');
+    Serial1.println("I got message");
+    Serial1.println(message);
     // Remove any trailing '\r' (carriage return) or extra spaces
     message.trim(); 
 
