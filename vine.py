@@ -7,16 +7,16 @@ from robot import drive_base, breakpoint
 def vine_mission():
     # Go to vine mission
     drive_base.turn(48)
-    drive_base.straight(-480)
+    drive_base.straight(-500)
     drive_base.turn(-43)
 
     #Go slow and push vine down
     drive_base.settings(100, 100, 100, 100)
     drive_base.straight(-130)
-    drive_base.straight(110)
+    drive_base.straight(130)
 
     # Go back home
     drive_base.settings(900, 900, 900, 900)
-    drive_base.turn(45)
+    drive_base.turn(48)
     drive_base.straight(700)
     drive_base.stop()

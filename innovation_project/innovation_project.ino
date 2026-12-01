@@ -16,7 +16,7 @@
 #define TURBIDITY_DANGER 500
 
 // Distance to the wall where ultrasonic sensor is facing.
-#define WALL_DISTANCE 8
+#define WALL_DISTANCE 12
 /* Depth sensor */
 int depth = 0;
 int depthPin = A1;

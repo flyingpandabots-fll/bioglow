@@ -51,7 +51,6 @@ def leafcutter_mission():
 
     # Go back home
     drive_base.arc(-90, 120)
-    right_arm.run_angle(200, 45)
     drive_base.straight(500)
     drive_base.stop()
 
