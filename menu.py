@@ -2,7 +2,7 @@
 from keystone import keystone_mission
 from leafcutter_with_elder import leafcutter_mission
 from drone import drone_mission
-from pybricks.parameters import Side
+from pybricks.parameters import Color, Side
 from rock2 import rock_mission
 from rr_es import rr_es_mission
 from vine import vine_mission
@@ -14,7 +14,7 @@ hub = PrimeHub()
 hub.display.orientation(up=Side.BOTTOM)
 slots = ["G", "0", "1", "2", "3", "4", "5"]
 next_index = 0
-
+hub.light.on(Color.BLUE)
 while True:
     # Rotate the list so next_index is at the front
     menu_order = slots[next_index:] + slots[:next_index]
