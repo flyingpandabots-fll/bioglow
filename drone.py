@@ -43,8 +43,8 @@ def drone_mission():
     robot.drive_base.straight(-50)
     # getting aligned with the landing area
     robot.drive_base.turn(-30)
-    robot.drive_base.straight(55)
-    robot.drive_base.straight(-35)
+    robot.drive_base.straight(53)
+    robot.drive_base.straight(-33)
     hub_name = robot.hub.system.info()["name"]
     print("Hub name:", hub_name)
     if hub_name == "bingo":

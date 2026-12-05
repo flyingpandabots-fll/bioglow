@@ -4,7 +4,7 @@
 #include <SoftwareSerial.h>
 #include <LiquidCrystal.h>
 /* Danger values */
-#define DEPTH_DANGER 300
+#define DEPTH_DANGER 200
 
 // Temperature where we need to alert
 #define TEMPERATURE_DANGER 65
